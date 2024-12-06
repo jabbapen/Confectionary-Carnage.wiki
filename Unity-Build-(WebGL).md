@@ -15,9 +15,9 @@ Open the "game" project from Unity Hub, and in the top ribbon menu, open `Files`
 ![image](https://github.com/user-attachments/assets/3ba27cc8-a32e-49cf-a869-06163eba5d70)
 ![image](https://github.com/user-attachments/assets/a01300ae-c4f9-449c-ae59-60523a9467bf)
 ## Recommended Settings
-WebGL: Code Optimization - Speed
-Resolution and Presentation: WebGL Template - Minimal
-Publishing Settings: Compression Format - Disabled
+* WebGL: Code Optimization - Speed
+* Resolution and Presentation: WebGL Template - Minimal
+* Publishing Settings: Compression Format - Disabled
 
 # 3: Build and Run!
 Hit the Build and Run button, and wait. Built files should appear in `game/Build/WebGL`, and the game should open in a new tab on localhost.
