@@ -1,11 +1,8 @@
-# Confectionary Carnage Wiki
-Welcome! In this wiki, we will describe the **User Manual** for Confectionary Carnage, our 2D platformer and dungeon builder.
+# User Manual
+## Installing/Deploying the Application
+See the page on Unity Deployment on this Wiki. Otherwise, follow these instructions. 
 
-## User Manual
-### Installing/Deploying the Application
-There is no need to install or deploy the application to use it. You can simply visit [our webpage](http://confectionary-carnage.com/). Simply follow the below instructions, and you're free to play!
-
-### How to Play
+## How to Play
 Go to [http://confectionary-carnage.com/](http://confectionary-carnage.com/). You will be greeted with the main menu, shown below: 
 
 <img width="929" alt="image" src="https://github.com/user-attachments/assets/a1598b77-b99a-44cd-97e8-ea3b0a9d2ceb">
@@ -21,12 +18,12 @@ Enter in a username. You will be greeted with an Error (see below) and not be al
 <img width="307" alt="image" src="https://github.com/user-attachments/assets/37fb1574-cb41-4462-aa93-9172dcd5a81d">
 
 
-### Build Mode
+## Build Mode
 If you pressed the __Build Level__ button in the previous screen, you should be taken to the Build Mode. In this Mode, you can build Hover your mouse over the question mark for instructions, or just read this guide.
 
 <img width="761" alt="image" src="https://github.com/user-attachments/assets/c11d1805-b803-4084-a2cb-a1aba19fe14c">
 
-#### Controls
+### Controls
 
 Level click to place a block. Right click to delete a block. The green arrows around the block act as a guide for where the block will be placed. Additionally, the block placement guide will follow your mouse. 
 
@@ -47,13 +44,13 @@ When the start/end brush is selected, putting down a start block will change the
 ![ezgif-4-d93e08727c](https://github.com/user-attachments/assets/e6b3d0ae-2b7e-43b4-8bba-d38b494bebfe)
 
 
-### Play Mode
+## Play Mode
 If you pressed the __Play Level__ button in the Choose a Mode screen, you should be taken to the Play Mode. In this mode, you play a (random) level created by others! Once you finish a level, you will automatically be taken to another (random) level! Try to finish as many levels (in one run) as possible to land yourself on the leaderboard! 
 
 <img width="744" alt="image" src="https://github.com/user-attachments/assets/1ee830d5-c9bb-4953-bfab-4879e7f12dfa">
 
 
-#### Controls
+### Controls
 Use WASD or the arrow keys to move around. 
 
 ![ezgif-4-30b44b42bd](https://github.com/user-attachments/assets/6f386175-9c82-480f-a78d-33a2e9900605)
@@ -69,13 +66,13 @@ Click your mouse to fire a projectile.
 ![ezgif-4-f8288deed7](https://github.com/user-attachments/assets/4a6273b0-d6a1-4ef8-b6a1-9ca042a114c0)
 
 
-#### Goal
+### Goal
 Get to the finish space to finish the level!
 
 <img width="73" alt="image" src="https://github.com/user-attachments/assets/044ef3b3-47ca-4635-a127-176f3ede360b">
 
 
-#### Tips
+### Tips
 Water slows you down, but it keeps you safe from enemies. Use this to your advantage to take enemies down.
 
 <img width="569" alt="image" src="https://github.com/user-attachments/assets/0581499b-e3c7-4406-91eb-099904d534df">
@@ -99,7 +96,7 @@ Once you take too many hits, you die and are taken to the Game Over screen, wher
 
 Click the Main Menu button to head back to the Main Menu. 
 
-### Adjusting Volume
+## Adjusting Volume
 Go to the __Main Menu__. Click on the __Options__ Button. It should open up the following menu:
 
 <img width="887" alt="image" src="https://github.com/user-attachments/assets/3018bdab-624c-4ed9-aa0f-f34f7fae5841">
