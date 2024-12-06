@@ -22,16 +22,42 @@ Enter in a username. You will be greeted with an Error (see below) and not be al
 
 
 ### Build Mode
-If you pressed the __Build Level__ button in the previous screen, you should be taken to the Build Mode. 
+If you pressed the __Build Level__ button in the previous screen, you should be taken to the Build Mode. In this Mode, you can build Hover your mouse over the question mark for instructions, or just read this guide.
+
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/c11d1805-b803-4084-a2cb-a1aba19fe14c">
+
+#### Controls
+
+Level click to place a block. Right click to delete a block. The green arrows around the block act as a guide for where the block will be placed. Additionally, the block placement guide will follow your mouse. 
+
+![ezgif-4-d384c717c8](https://github.com/user-attachments/assets/2a6ec361-cd75-42be-abcc-8b3c3e7406da)
+
+Hold down your mouse and drag to quickly put down blocks. 
+
+![](https://s4.ezgif.com/tmp/ezgif-4-59edc73aa3.gif)
+
+
+Select tiles from the palette towards the bottom of the screen to switch brush colors 
+
+![ezgif-4-98ed28f59b](https://github.com/user-attachments/assets/5b53bc0e-5100-4f9e-adc5-db773a050e89)
+
+
+When the start/end brush is selected, putting down a start block will change the brush to be an end block (and vice versa). 
+
+![ezgif-4-d93e08727c](https://github.com/user-attachments/assets/e6b3d0ae-2b7e-43b4-8bba-d38b494bebfe)
+
 
 ### Play Mode
-If you pressed the __Play Level__ button in the Choose a Mode screen, you should be taken to the Play Mode. In this mode, you play a (random) level created by others! Try to finish as many levels (in one run) as possible to land yourself on the leaderboard! 
+If you pressed the __Play Level__ button in the Choose a Mode screen, you should be taken to the Play Mode. In this mode, you play a (random) level created by others! Once you finish a level, you will automatically be taken to another (random) level! Try to finish as many levels (in one run) as possible to land yourself on the leaderboard! 
 
 <img width="744" alt="image" src="https://github.com/user-attachments/assets/1ee830d5-c9bb-4953-bfab-4879e7f12dfa">
 
 
-#### Basic Controls
+#### Controls
 Use WASD or the arrow keys to move around. 
+
+![ezgif-4-30b44b42bd](https://github.com/user-attachments/assets/6f386175-9c82-480f-a78d-33a2e9900605)
+
 
 Move your mouse to rotate the direction of your character.
 
@@ -43,13 +69,13 @@ Click your mouse to fire a projectile.
 ![ezgif-4-f8288deed7](https://github.com/user-attachments/assets/4a6273b0-d6a1-4ef8-b6a1-9ca042a114c0)
 
 
-#### The Goal
+#### Goal
 Get to the finish space to finish the level!
 
 <img width="73" alt="image" src="https://github.com/user-attachments/assets/044ef3b3-47ca-4635-a127-176f3ede360b">
 
 
-#### Some Tips
+#### Tips
 Water slows you down, but it keeps you safe from enemies. Use this to your advantage to take enemies down.
 
 <img width="569" alt="image" src="https://github.com/user-attachments/assets/0581499b-e3c7-4406-91eb-099904d534df">
@@ -60,14 +86,11 @@ Lava won't hurt you, instead acting like a wall.
 
 Speaking of walls, the chocolate bricks act just like them!
 
+<img width="358" alt="image" src="https://github.com/user-attachments/assets/4a619818-31d0-43ef-8ed8-fd9725ef99a9">
 
-
-There are various types of enemies. Some hurl projectiles, while others can kill you by touching you. Some can even explode into a circle of projectiles (We won't spoil which is which... That's your job to figure out). Stay vigilant, and stay sharp.
+There are various types of enemies. Some hurl projectiles, while others can kill you by touching you. Some can even explode upon death into a circle of projectiles (We won't spoil which is which... That's your job to figure out). Stay vigilant, and stay sharp.
 
 <img width="299" alt="image" src="https://github.com/user-attachments/assets/cd436a9f-872c-48bd-8866-5a25c1048078">
-
-
-
 
 
 Once you take too many hits, you die and are taken to the Game Over screen, where you can see a Leaderboard. 
