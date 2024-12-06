@@ -13,7 +13,7 @@ In the Unity Hub, go to `Installs`, click on `Add Modules`, and select `WebGL Bu
 # 2: Open Project and Apply Build Settings
 Open the "game" project from Unity Hub, and in the top ribbon menu, open `Files` > `Build Settings`. Find the WebGL section of the menu. 
 ![image](https://github.com/user-attachments/assets/3ba27cc8-a32e-49cf-a869-06163eba5d70)
-![image](https://github.com/user-attachments/assets/4689185d-a5a5-418b-ad31-380fe1b14ffd)
+![image](https://github.com/user-attachments/assets/a01300ae-c4f9-449c-ae59-60523a9467bf)
 ## Recommended Settings
 WebGL: Code Optimization - Speed
 Resolution and Presentation: WebGL Template - Minimal
